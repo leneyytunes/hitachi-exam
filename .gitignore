@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+
+# Gradle / Java build output
+.gradle/
+build/
+out/
+target/
+bin/
+*.class

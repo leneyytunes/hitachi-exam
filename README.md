@@ -1,7 +1,3 @@
-# SmartPark Parking Management API
-
-SmartPark is a Spring Boot REST API for managing parking lots, vehicles, check-ins, check-outs, occupancy, and currently parked vehicles.
-
 ## Requirements
 
 - Java 25, or any installed Java version compatible with the project toolchain

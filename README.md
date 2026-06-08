@@ -33,6 +33,22 @@ The API runs at:
 http://localhost:8080
 ```
 
+## Swagger / OpenAPI
+
+For easier to navigate, read and access of every API, I added Swagger UI. It is available after the application starts:
+
+```text
+http://localhost:8080/swagger-ui.html
+```
+
+The generated OpenAPI JSON is available at:
+
+```text
+http://localhost:8080/v3/api-docs
+```
+
+Swagger documents the REST endpoints under `/v1/api/**` and can be used to inspect request/response schemas or try API calls from the browser.
+
 ## Database
 
 The application uses an in-memory H2 database initialized by Flyway.
